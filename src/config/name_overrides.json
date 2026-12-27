@@ -1,0 +1,23 @@
+{
+  "tokens": {
+    "de": "德", "van": "范", "von": "冯", "der": "德", "den": "登", "ter": "特", "ten": "滕",
+    "dos": "多斯", "das": "达斯", "da": "达", "di": "迪", "du": "杜", "del": "德尔", "della": "德拉",
+    "la": "拉", "le": "勒", "les": "莱斯", "el": "埃尔", "al": "阿尔", "bin": "本", "het": "赫特",
+    "op": "奥普", "Jr": "小", "Jnr": "小", "Jr.": "小", "II": "二世", "III": "三世"
+  },
+  "full": {
+    "Hulk": "浩克", "Raphinha": "拉菲尼亚", "Fabinho": "法比尼奥", "Marquinhos": "马尔基尼奥斯",
+    "Talisca": "塔利斯卡", "Ganso": "甘索", "Tite": "蒂特", "Monchi": "蒙奇", "Peque": "佩克",
+    "Cuca": "库卡", "Zizo": "齐佐", "Cicinho": "西西尼奥", "Dória": "多里亚", "Lyanco": "良科",
+    "Claudinho": "克劳迪尼奥", "Vitinho": "维蒂尼奥", "Pepê": "佩佩", "Lucão": "卢康",
+    "Rodrigão": "罗德里冈", "Marcinho": "马尔西尼奥", "Vitinha": "维蒂尼亚", "Vozinha": "沃齐尼亚",
+    "Gabaski": "加巴斯奇", "Mexer": "梅谢尔", "Neblú": "内布卢", "Calú": "卡卢", "Mángel": "曼赫尔",
+    "Marquitos": "马尔基托斯", "Dellatorre": "德拉托雷", "Héliton": "赫利顿", "Maracás": "马拉卡斯",
+    "Capixaba": "卡皮沙巴", "Adryelson": "阿德里尔森", "Dawhan": "达万", "Alemão": "阿莱芒",
+    "Pauleta": "保莱塔", "Akwá": "阿夸", "Zetti": "泽蒂", "Michu": "米楚", "Voro": "沃罗",
+    "Chendo": "琴多", "Nayim": "纳伊姆", "Tulipa": "图利帕", "Bubista": "布比斯塔", "Toché": "托切",
+    "Paquito": "帕基托", "Betrancourt": "贝特朗库尔", "Roque Santa Cruz": "罗克·圣克鲁斯",
+    "Ronaldinho": "罗纳尔迪尼奥", "Messi": "梅西", "Neymar": "内马尔", "Lewandowski": "莱万多夫斯基",
+    "Neuer": "诺伊尔", "Haaland": "哈兰德", "Woltemade": "沃尔特马德", "Saka": "萨卡", "Yamal": "亚马尔"
+  }
+}

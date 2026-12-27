@@ -1,0 +1,4 @@
+# 仅打包发布版 exe、重新生成图标/悬浮球位图时需要（运行工具本身不需要）
+# 运行工具本体依赖：Python 3.12+、backports.zstd（Python 3.14+ 使用标准库 compression.zstd）、随附 src/vendor/fmsave
+pyinstaller>=6
+pillow>=10

@@ -1,0 +1,31 @@
+{
+  "jobs": {
+    "manager": {"label": "主教练", "category": "教练组", "rating": "manager", "template": "manager", "hireable": true},
+    "assistant_manager": {"label": "助理教练", "category": "教练组", "rating": "assistant_manager", "template": "assistant_manager", "hireable": true},
+    "coach": {"label": "教练", "category": "教练组", "rating": "coach", "template": "coach", "hireable": true},
+    "fitness_coach": {"label": "体能教练", "category": "教练组", "rating": "fitness_coach", "template": "fitness_coach", "hireable": true},
+    "goalkeeping_coach": {"label": "门将教练", "category": "教练组", "rating": "goalkeeping_coach", "template": "goalkeeping_coach", "hireable": true},
+    "set_piece_coach": {"label": "定位球教练", "category": "教练组", "rating": "set_piece_coach", "template": "set_piece_coach", "hireable": true},
+    "scout": {"label": "球探", "category": "球探", "rating": "scout", "template": "scout", "hireable": true},
+    "chief_scout": {"label": "首席球探", "category": "球探", "rating": "scout", "template": "scout", "hireable": true},
+    "loan_manager": {"label": "租借经理", "category": "管理", "rating": "loan_manager", "template": "director", "hireable": true},
+    "director_of_football": {"label": "足球总监", "category": "管理", "rating": "director_of_football", "template": "director", "hireable": true},
+    "technical_director": {"label": "技术总监", "category": "管理", "rating": "technical_director", "template": "director", "hireable": true},
+    "head_of_youth_development": {"label": "青训主管", "category": "青训", "rating": "head_of_youth_development", "template": "youth", "hireable": true},
+    "physio": {"label": "理疗师", "category": "医疗", "rating": "physio", "template": "physio", "hireable": true},
+    "head_physio": {"label": "首席理疗师", "category": "医疗", "rating": "physio", "template": "physio", "hireable": true},
+    "doctor": {"label": "队医", "category": "医疗", "rating": "physio", "template": "physio", "hireable": true},
+    "chief_doctor": {"label": "首席队医", "category": "医疗", "rating": "physio", "template": "physio", "hireable": true},
+    "sports_scientist": {"label": "运动科学家", "category": "医疗", "rating": "sports_scientist", "template": "sports_scientist", "hireable": true},
+    "head_of_sports_science": {"label": "运动科学主管", "category": "医疗", "rating": "sports_scientist", "template": "sports_scientist", "hireable": true},
+    "performance_analyst": {"label": "表现分析师", "category": "分析", "rating": "chief_data_analyst", "template": "analyst", "hireable": true},
+    "head_performance_analyst": {"label": "表现分析主管", "category": "分析", "rating": "chief_data_analyst", "template": "analyst", "hireable": true},
+    "recruitment_analyst": {"label": "招聘分析师", "category": "分析", "rating": "chief_data_analyst", "template": "analyst", "hireable": true},
+    "chairperson": {"label": "主席", "category": "董事会", "rating": null, "template": null, "hireable": false},
+    "director": {"label": "董事", "category": "董事会", "rating": null, "template": null, "hireable": false},
+    "managing_director": {"label": "执行董事", "category": "董事会", "rating": null, "template": null, "hireable": false},
+    "owner": {"label": "所有者", "category": "董事会", "rating": null, "template": null, "hireable": false},
+    "president": {"label": "名誉主席", "category": "董事会", "rating": null, "template": null, "hireable": false}
+  },
+  "categories": ["教练组", "球探", "分析", "医疗", "青训", "管理"]
+}

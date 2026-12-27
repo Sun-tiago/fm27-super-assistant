@@ -1,0 +1,52 @@
+{
+  "templates": {
+    "manager": {
+      "label": "主教练", "weights": {"motivating": 0.18, "people_management": 0.18, "tactical_knowledge": 0.15, "determination": 0.12, "authority": 0.10, "judging_player_ability": 0.10, "judging_player_potential": 0.07, "tactical": 0.10},
+      "keys": {"motivating": {"t": 10, "p": 0.8}, "tactical_knowledge": {"t": 10, "p": 0.8}}
+    },
+    "assistant_manager": {
+      "label": "助理教练", "weights": {"people_management": 0.18, "motivating": 0.16, "judging_player_ability": 0.15, "judging_player_potential": 0.15, "tactical_knowledge": 0.14, "tactical": 0.12, "determination": 0.10},
+      "keys": {"judging_player_ability": {"t": 10, "p": 0.8}, "judging_player_potential": {"t": 10, "p": 0.8}}
+    },
+    "coach": {
+      "label": "教练", "weights": {"technical": 0.16, "tactical": 0.14, "attacking": 0.10, "defending": 0.10, "possession": 0.10, "motivating": 0.14, "people_management": 0.10, "fitness": 0.06, "working_with_youngsters": 0.10},
+      "keys": {"motivating": {"t": 9, "p": 0.7}}
+    },
+    "fitness_coach": {
+      "label": "体能教练", "weights": {"fitness": 0.32, "sports_science": 0.20, "motivating": 0.18, "people_management": 0.10, "determination": 0.10, "working_with_youngsters": 0.10},
+      "keys": {"fitness": {"t": 10, "p": 0.9}}
+    },
+    "goalkeeping_coach": {
+      "label": "门将教练", "weights": {"goalkeeping": 0.40, "technical": 0.15, "tactical": 0.10, "motivating": 0.15, "people_management": 0.10, "working_with_youngsters": 0.10},
+      "keys": {"goalkeeping": {"t": 10, "p": 0.9}}
+    },
+    "set_piece_coach": {
+      "label": "定位球教练", "weights": {"set_pieces": 0.45, "attacking": 0.15, "defending": 0.10, "tactical": 0.10, "technical": 0.10, "motivating": 0.10},
+      "keys": {"set_pieces": {"t": 10, "p": 0.9}}
+    },
+    "scout": {
+      "label": "球探", "weights": {"judging_player_ability": 0.34, "judging_player_potential": 0.28, "adaptability": 0.10, "determination": 0.10, "negotiating": 0.08, "tactical_knowledge": 0.10},
+      "keys": {"judging_player_ability": {"t": 10, "p": 0.9}, "judging_player_potential": {"t": 10, "p": 0.9}}
+    },
+    "analyst": {
+      "label": "数据分析师", "weights": {"analysing_data": 0.40, "tactical_knowledge": 0.15, "judging_player_ability": 0.10, "judging_player_potential": 0.10, "technical": 0.10, "tactical": 0.15},
+      "keys": {"analysing_data": {"t": 10, "p": 0.9}}
+    },
+    "physio": {
+      "label": "医疗/理疗", "weights": {"physiotherapy": 0.45, "sports_science": 0.20, "people_management": 0.15, "motivating": 0.10, "adaptability": 0.10},
+      "keys": {"physiotherapy": {"t": 10, "p": 0.9}}
+    },
+    "sports_scientist": {
+      "label": "运动科学", "weights": {"sports_science": 0.40, "fitness": 0.25, "analysing_data": 0.15, "motivating": 0.10, "people_management": 0.10},
+      "keys": {"sports_science": {"t": 10, "p": 0.8}}
+    },
+    "director": {
+      "label": "总监/管理", "weights": {"negotiating": 0.25, "judging_player_ability": 0.15, "judging_player_potential": 0.15, "judging_staff_ability": 0.15, "people_management": 0.15, "authority": 0.15},
+      "keys": {"negotiating": {"t": 10, "p": 0.8}}
+    },
+    "youth": {
+      "label": "青训", "weights": {"working_with_youngsters": 0.30, "judging_player_potential": 0.25, "people_management": 0.15, "motivating": 0.15, "technical": 0.08, "tactical": 0.07},
+      "keys": {"working_with_youngsters": {"t": 10, "p": 0.9}, "judging_player_potential": {"t": 10, "p": 0.8}}
+    }
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "version": 2,
+  "positions": {
+    "GK": "门将", "DL": "左后卫", "DC": "中卫", "DR": "右后卫", "WBL": "左翼卫", "WBR": "右翼卫",
+    "DM": "后腰", "ML": "左前卫", "MC": "中场", "MR": "右前卫", "AML": "左边锋", "AMC": "前腰", "AMR": "右边锋", "ST": "前锋"
+  },
+  "groups": { "GK": ["GK"], "DEF": ["DL", "DC", "DR", "WBL", "WBR"], "MID": ["DM", "ML", "MC", "MR"], "ATT": ["AML", "AMC", "AMR", "ST"] },
+  "roles": [
+    {
+      "key": "Goalkeeper", "label": "门将", "group": "GK", "positions": ["GK"],
+      "weights": {"handling": 5, "reflexes": 5, "aerial_reach": 4, "command_of_area": 4, "communication": 3, "kicking": 2, "one_on_ones": 4, "positioning": 4, "composure": 3, "decisions": 3, "concentration": 3, "agility": 3},
+      "keys": {"reflexes": {"t": 11, "p": 1.0}, "handling": {"t": 10, "p": 0.9}, "aerial_reach": {"t": 11, "p": 0.8}}
+    },
+    {
+      "key": "Sweeper Keeper", "label": "清道夫门将", "group": "GK", "positions": ["GK"],
+      "weights": {"reflexes": 5, "handling": 4, "aerial_reach": 3, "command_of_area": 3, "communication": 3, "kicking": 4, "passing": 3, "one_on_ones": 5, "rushing_out": 4, "composure": 4, "anticipation": 4, "decisions": 3, "positioning": 3},
+      "keys": {"reflexes": {"t": 11, "p": 1.0}, "kicking": {"t": 10, "p": 0.8}, "composure": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Ball-Playing Goalkeeper", "label": "出球门将", "group": "GK", "positions": ["GK"],
+      "weights": {"reflexes": 4, "handling": 4, "aerial_reach": 3, "command_of_area": 2, "communication": 3, "kicking": 4, "passing": 5, "composure": 5, "decisions": 4, "anticipation": 3, "one_on_ones": 3, "positioning": 3, "rushing_out": 3},
+      "keys": {"reflexes": {"t": 11, "p": 1.0}, "passing": {"t": 10, "p": 0.9}, "composure": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Centre-Back", "label": "中卫", "group": "DEF", "positions": ["DC"],
+      "weights": {"tackling": 5, "marking": 5, "heading": 4, "jumping_reach": 3, "positioning": 4, "concentration": 3, "strength": 4, "pace": 3, "acceleration": 2, "composure": 2, "bravery": 2, "anticipation": 3, "decisions": 3},
+      "keys": {"pace": {"t": 10, "p": 1.0}, "acceleration": {"t": 10, "p": 0.9}, "concentration": {"t": 9, "p": 0.8}, "marking": {"t": 9, "p": 0.8}},
+      "traits": {"DIVES_INTO_TACKLES": 0.4}
+    },
+    {
+      "key": "Ball-Playing Centre-Back", "label": "出球中卫", "group": "DEF", "positions": ["DC"],
+      "weights": {"tackling": 4, "marking": 4, "heading": 3, "positioning": 4, "concentration": 3, "strength": 3, "composure": 4, "passing": 5, "decisions": 4, "vision": 3, "first_touch": 2, "anticipation": 3, "pace": 2},
+      "keys": {"pace": {"t": 9, "p": 1.0}, "passing": {"t": 10, "p": 0.9}, "composure": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "No-Nonsense Centre-Back", "label": "传统中卫", "group": "DEF", "positions": ["DC"],
+      "weights": {"tackling": 5, "marking": 5, "heading": 5, "positioning": 4, "strength": 5, "bravery": 4, "concentration": 3, "jumping_reach": 3, "decisions": 2},
+      "keys": {"pace": {"t": 9, "p": 1.0}, "concentration": {"t": 9, "p": 0.8}}
+    },
+    {
+      "key": "Wide Centre-Back", "label": "靠边中卫", "group": "DEF", "positions": ["DC", "DR", "DL", "WBR", "WBL"],
+      "weights": {"tackling": 3, "marking": 3, "heading": 2, "positioning": 3, "strength": 3, "pace": 3, "acceleration": 3, "stamina": 3, "work_rate": 3, "passing": 2, "dribbling": 2, "anticipation": 2, "decisions": 2, "crossing": 2},
+      "keys": {"pace": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Full-Back", "label": "边后卫", "group": "DEF", "positions": ["DL", "DR"],
+      "weights": {"tackling": 4, "marking": 3, "positioning": 3, "crossing": 3, "pace": 4, "acceleration": 3, "stamina": 4, "work_rate": 4, "anticipation": 3, "concentration": 2, "decisions": 2, "teamwork": 3},
+      "keys": {"pace": {"t": 10, "p": 0.9}, "stamina": {"t": 10, "p": 0.7}, "tackling": {"t": 9, "p": 0.8}},
+      "foot_pref": "same"
+    },
+    {
+      "key": "Wing-Back", "label": "翼卫", "group": "DEF", "positions": ["WBL", "WBR", "DL", "DR"],
+      "weights": {"crossing": 4, "dribbling": 3, "passing": 3, "tackling": 3, "positioning": 2, "pace": 4, "acceleration": 4, "stamina": 5, "work_rate": 5, "off_the_ball": 3, "anticipation": 2, "teamwork": 3},
+      "keys": {"pace": {"t": 11, "p": 1.0}, "stamina": {"t": 11, "p": 0.9}},
+      "foot_pref": "same",
+      "traits": {"GETS_FORWARD_WHENEVER_POSSIBLE": 1.2, "RUNS_WITH_BALL_DOWN_RIGHT": 0.5, "RUNS_WITH_BALL_DOWN_LEFT": 0.5}
+    },
+    {
+      "key": "Inverted Wing-Back", "label": "内切翼卫", "group": "DEF", "positions": ["DL", "DR", "WBL", "WBR", "DM", "MC"],
+      "weights": {"passing": 4, "first_touch": 3, "technique": 3, "decisions": 3, "vision": 3, "positioning": 3, "tackling": 3, "teamwork": 4, "work_rate": 4, "stamina": 4, "composure": 3, "anticipation": 3},
+      "keys": {"passing": {"t": 11, "p": 0.9}, "decisions": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Complete Wing-Back", "label": "全能翼卫", "group": "DEF", "positions": ["WBL", "WBR", "DL", "DR"],
+      "weights": {"crossing": 4, "dribbling": 4, "passing": 3, "tackling": 3, "off_the_ball": 3, "pace": 4, "acceleration": 4, "stamina": 5, "work_rate": 5, "teamwork": 3, "anticipation": 3, "technique": 3},
+      "keys": {"stamina": {"t": 12, "p": 1.0}, "pace": {"t": 11, "p": 0.9}},
+      "foot_pref": "same",
+      "traits": {"GETS_FORWARD_WHENEVER_POSSIBLE": 1.2, "RUNS_WITH_BALL_DOWN_RIGHT": 0.6, "RUNS_WITH_BALL_DOWN_LEFT": 0.6, "RUNS_WITH_BALL_OFTEN": 0.5}
+    },
+    {
+      "key": "Defensive Midfielder", "label": "后腰", "group": "MID", "positions": ["DM", "MC"],
+      "weights": {"tackling": 4, "marking": 3, "positioning": 4, "anticipation": 3, "decisions": 3, "teamwork": 3, "work_rate": 3, "stamina": 3, "strength": 3, "passing": 3, "concentration": 2, "composure": 2},
+      "keys": {"positioning": {"t": 10, "p": 0.9}, "work_rate": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Anchor", "label": "拖后后腰", "group": "MID", "positions": ["DM"],
+      "weights": {"marking": 4, "tackling": 4, "positioning": 4, "concentration": 4, "anticipation": 3, "decisions": 3, "strength": 3, "jumping_reach": 2, "teamwork": 3, "passing": 2, "composure": 2},
+      "keys": {"concentration": {"t": 11, "p": 0.9}, "positioning": {"t": 11, "p": 0.9}}
+    },
+    {
+      "key": "Ball-Winning Midfielder", "label": "抢球机器", "group": "MID", "positions": ["DM", "MC"],
+      "weights": {"tackling": 5, "aggression": 4, "work_rate": 5, "stamina": 4, "teamwork": 4, "bravery": 3, "strength": 3, "anticipation": 3, "positioning": 2, "determination": 2},
+      "keys": {"work_rate": {"t": 11, "p": 1.0}, "tackling": {"t": 11, "p": 1.0}}
+    },
+    {
+      "key": "Deep-Lying Playmaker", "label": "拖后组织核心", "group": "MID", "positions": ["DM", "MC"],
+      "weights": {"passing": 5, "vision": 5, "decisions": 4, "first_touch": 4, "technique": 3, "composure": 4, "teamwork": 3, "positioning": 2, "long_shots": 2},
+      "keys": {"passing": {"t": 11, "p": 1.0}, "vision": {"t": 11, "p": 1.0}, "composure": {"t": 10, "p": 0.7}},
+      "traits": {"DICTATES_TEMPO": 1.2, "TRIES_LONG_RANGE_PASSES": 0.6, "TRIES_KILLER_BALLS_OFTEN": 0.8, "COMES_DEEP_TO_GET_BALL": 0.5}
+    },
+    {
+      "key": "Box-To-Box Midfielder", "label": "全能中场", "group": "MID", "positions": ["MC", "DM"],
+      "weights": {"stamina": 5, "work_rate": 4, "passing": 3, "tackling": 3, "dribbling": 3, "long_shots": 3, "off_the_ball": 3, "strength": 3, "teamwork": 3, "acceleration": 2, "pace": 2, "decisions": 2},
+      "keys": {"stamina": {"t": 12, "p": 1.0}, "work_rate": {"t": 11, "p": 0.9}}
+    },
+    {
+      "key": "Mezzala", "label": "伪边锋", "group": "MID", "positions": ["MC", "AMC", "ML", "MR"],
+      "weights": {"dribbling": 4, "passing": 4, "first_touch": 4, "technique": 4, "off_the_ball": 4, "vision": 3, "acceleration": 3, "flair": 3, "work_rate": 3, "stamina": 3, "decisions": 2},
+      "keys": {"dribbling": {"t": 11, "p": 0.9}, "work_rate": {"t": 10, "p": 0.8}}
+    },
+    {
+      "key": "Advanced Playmaker", "label": "前场组织核心", "group": "MID", "positions": ["AMC", "MC", "AML", "AMR"],
+      "weights": {"passing": 5, "vision": 5, "first_touch": 4, "technique": 4, "decisions": 4, "off_the_ball": 3, "composure": 3, "teamwork": 3, "dribbling": 2, "long_shots": 2},
+      "keys": {"passing": {"t": 12, "p": 1.0}, "vision": {"t": 12, "p": 1.0}, "decisions": {"t": 10, "p": 0.8}},
+      "traits": {"DICTATES_TEMPO": 1.0, "TRIES_KILLER_BALLS_OFTEN": 1.0, "TRIES_LONG_RANGE_PASSES": 0.5}
+    },
+    {
+      "key": "Attacking Midfielder", "label": "前腰", "group": "MID", "positions": ["AMC", "MC"],
+      "weights": {"passing": 4, "dribbling": 4, "first_touch": 4, "off_the_ball": 4, "long_shots": 3, "finishing": 3, "technique": 4, "vision": 3, "work_rate": 3, "acceleration": 3, "stamina": 2},
+      "keys": {"off_the_ball": {"t": 11, "p": 0.9}, "passing": {"t": 11, "p": 0.8}},
+      "traits": {"TRIES_KILLER_BALLS_OFTEN": 0.6, "SHOOTS_FROM_DISTANCE": 0.4}
+    },
+    {
+      "key": "Shadow Striker", "label": "影锋", "group": "MID", "positions": ["AMC", "AMR", "AML", "ST"],
+      "weights": {"off_the_ball": 5, "finishing": 4, "composure": 4, "first_touch": 3, "dribbling": 3, "acceleration": 3, "pace": 3, "work_rate": 3, "anticipation": 3, "long_shots": 2, "passing": 2},
+      "keys": {"finishing": {"t": 11, "p": 1.0}, "off_the_ball": {"t": 12, "p": 1.0}}
+    },
+    {
+      "key": "Winger", "label": "边锋", "group": "ATT", "positions": ["AML", "AMR", "ML", "MR"],
+      "weights": {"crossing": 5, "dribbling": 4, "pace": 4, "acceleration": 4, "technique": 3, "off_the_ball": 3, "work_rate": 3, "stamina": 3, "agility": 3, "balance": 2},
+      "keys": {"pace": {"t": 11, "p": 1.0}, "crossing": {"t": 11, "p": 0.9}, "dribbling": {"t": 11, "p": 0.9}},
+      "foot_pref": "same",
+      "traits": {"RUNS_WITH_BALL_DOWN_RIGHT": 0.8, "RUNS_WITH_BALL_DOWN_LEFT": 0.8, "KNOCKS_BALL_PAST_OPPONENT": 0.6, "CROSSES_EARLY": 0.5}
+    },
+    {
+      "key": "Inside Forward", "label": "内切边锋", "group": "ATT", "positions": ["AMR", "AML", "MR", "ML"],
+      "weights": {"dribbling": 4, "finishing": 4, "first_touch": 4, "technique": 3, "pace": 4, "acceleration": 4, "off_the_ball": 4, "long_shots": 3, "agility": 3, "balance": 3, "composure": 3},
+      "keys": {"pace": {"t": 11, "p": 1.0}, "acceleration": {"t": 11, "p": 0.9}, "finishing": {"t": 10, "p": 0.9}},
+      "foot_pref": "opposite",
+      "traits": {"RUNS_WITH_BALL_OFTEN": 0.8, "KNOCKS_BALL_PAST_OPPONENT": 0.6, "MOVES_INTO_CHANNELS": 0.5, "SHOOTS_FROM_DISTANCE": 0.4}
+    },
+    {
+      "key": "Inverted Winger", "label": "内切型边锋", "group": "ATT", "positions": ["AML", "AMR", "ML", "MR"],
+      "weights": {"dribbling": 4, "passing": 4, "first_touch": 4, "vision": 3, "technique": 3, "off_the_ball": 3, "pace": 3, "acceleration": 3, "agility": 3, "decisions": 3},
+      "keys": {"dribbling": {"t": 11, "p": 0.9}, "passing": {"t": 10, "p": 0.8}},
+      "foot_pref": "opposite",
+      "traits": {"RUNS_WITH_BALL_OFTEN": 0.6, "TRIES_KILLER_BALLS_OFTEN": 0.5}
+    },
+    {
+      "key": "Advanced Forward", "label": "突前前锋", "group": "ATT", "positions": ["ST"],
+      "weights": {"finishing": 4, "off_the_ball": 4, "pace": 4, "acceleration": 4, "first_touch": 3, "composure": 3, "dribbling": 2, "anticipation": 3},
+      "keys": {"finishing": {"t": 11, "p": 1.0}, "pace": {"t": 10, "p": 0.8}},
+      "traits": {"MOVES_INTO_CHANNELS": 0.8, "LIKES_TO_TRY_TO_BEAT_OFFSIDE_TRAP": 0.6, "SHOOTS_FROM_DISTANCE": 0.3}
+    },
+    {
+      "key": "Poacher", "label": "抢点前锋", "group": "ATT", "positions": ["ST"],
+      "weights": {"finishing": 5, "off_the_ball": 5, "composure": 4, "first_touch": 3, "anticipation": 3, "acceleration": 3, "pace": 3, "heading": 2},
+      "keys": {"finishing": {"t": 11, "p": 1.0}, "composure": {"t": 10, "p": 0.9}},
+      "traits": {"MOVES_INTO_CHANNELS": 0.6, "LIKES_TO_TRY_TO_BEAT_OFFSIDE_TRAP": 0.4}
+    },
+    {
+      "key": "Target Forward", "label": "支点中锋", "group": "ATT", "positions": ["ST"],
+      "weights": {"heading": 5, "jumping_reach": 4, "strength": 5, "first_touch": 3, "passing": 2, "off_the_ball": 2, "finishing": 3, "composure": 2, "balance": 2, "bravery": 2, "teamwork": 3},
+      "keys": {"strength": {"t": 12, "p": 1.0}, "heading": {"t": 11, "p": 1.0}, "jumping_reach": {"t": 11, "p": 0.9}}
+    },
+    {
+      "key": "Deep-Lying Forward", "label": "拖后前锋", "group": "ATT", "positions": ["ST", "AMC"],
+      "weights": {"passing": 3, "first_touch": 4, "vision": 2, "technique": 2, "off_the_ball": 2, "finishing": 3, "composure": 3, "teamwork": 3, "strength": 2, "dribbling": 2, "long_shots": 2},
+      "keys": {"finishing": {"t": 10, "p": 0.8}, "passing": {"t": 10, "p": 0.8}},
+      "traits": {"COMES_DEEP_TO_GET_BALL": 1.0, "TRIES_KILLER_BALLS_OFTEN": 0.6}
+    },
+    {
+      "key": "Pressing Forward", "label": "逼抢前锋", "group": "ATT", "positions": ["ST"],
+      "weights": {"work_rate": 5, "stamina": 4, "aggression": 3, "off_the_ball": 4, "pace": 4, "acceleration": 4, "finishing": 3, "teamwork": 4, "determination": 3, "composure": 2, "first_touch": 2},
+      "keys": {"work_rate": {"t": 12, "p": 1.0}, "stamina": {"t": 11, "p": 0.8}},
+      "traits": {"MOVES_INTO_CHANNELS": 0.4}
+    }
+  ]
+}

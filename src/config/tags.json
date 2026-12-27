@@ -1,0 +1,49 @@
+{
+  "elite_prospect": {
+    "max_age": 20,
+    "min_pa": 170,
+    "min_gap": 20
+  },
+  "wonderkid": {
+    "max_age": 21,
+    "min_pa": 150,
+    "min_gap": 20
+  },
+  "developing": {
+    "max_age": 23,
+    "min_pa": 130,
+    "min_gap": 15
+  },
+  "ready": 72,
+  "elite_ready": 85,
+  "superstar": {
+    "ca_window": 5,
+    "percentile": 0.1
+  },
+  "value": 85,
+  "mental_elite": 15,
+  "speed": 30,
+  "aerial": {
+    "heading_jumping": 28,
+    "min_height": 185
+  },
+  "playmaker": 42,
+  "big_game": {
+    "important_matches": 15,
+    "pressure": 14
+  },
+  "injury_prone": 14,
+  "fitness": {
+    "natural_fitness": 15,
+    "injury_proneness": 8
+  },
+  "set_piece": 30,
+  "versatility": 16,
+  "balanced_feet": 15,
+  "contract_year": 1.0,
+  "free_soon": 0.5,
+  "data_good": {
+    "rating": 7.2,
+    "minutes": 900
+  }
+}

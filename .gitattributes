@@ -1,0 +1,24 @@
+# 默认按内容自动识别文本/二进制
+* text=auto
+
+# Windows 批处理必须保持 CRLF，避免克隆后 chcp / 行尾异常
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 源码与文档统一 LF
+*.py text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+LICENSE text eol=lf
+
+# 二进制资源
+*.ico binary
+*.png binary
+*.jpg binary
+*.bin binary
+*.sqlite binary
